@@ -1,0 +1,8 @@
+name = "emojis+26.1-rc-2-1.0.3"
+filename = "emojis+26.1-rc-2-1.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KQwtIZnW/versions/YyOkYL98/emojis%2B26.1-rc-2-1.0.3.jar"
+hash-format = "sha512"
+hash = "9df7734797aa5f49b1d0cd590d463f29f2d54953d40643a2ea2e7d1c048e444f282b7ed5a22d58fb276b2768ad6d38f1b4a33f7fff5023a551534237b2dbfa55"

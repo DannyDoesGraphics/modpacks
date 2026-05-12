@@ -1,0 +1,8 @@
+name = "Fantasy Shaders Unbound v1.0"
+filename = "Fantasy Shaders Unbound v1.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Q1ICdkzj/versions/9adpLTX7/Fantasy%20Shaders%20Unbound%20v1.0.zip"
+hash-format = "sha512"
+hash = "7c7259e629024e894a9d9a6eca3782d82292c8651ed274d0176063ab4707d949ddbac642a58d40269db5c7fa6b7112ef2cfa8b36ba33d274b2697703524b9207"

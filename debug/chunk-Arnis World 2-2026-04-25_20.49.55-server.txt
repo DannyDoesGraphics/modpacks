@@ -1,0 +1,294 @@
+---- Minecraft Chunk IO Error Report ----
+// Welp
+
+Time: 2026-04-25 20:49:55
+Description: Chunk found in invalid location
+
+java.lang.IllegalStateException: Retrieved chunk position [3, 51] does not match requested [3, 19]
+	at knot//net.minecraft.world.level.chunk.storage.ChunkIOErrorReporter.createMisplacedChunkReport(ChunkIOErrorReporter.java:16)
+	at knot//net.minecraft.world.level.chunk.storage.ChunkIOErrorReporter.reportMisplacedChunk(ChunkIOErrorReporter.java:24)
+	at knot//net.minecraft.world.level.chunk.storage.SerializableChunkData.read(SerializableChunkData.java:230)
+	at knot//net.minecraft.server.level.ChunkMap.lambda$scheduleChunkLoad$3(ChunkMap.java:601)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:667)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:173)
+	at knot//net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.doRunTask(ServerChunkCache.java:617)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:147)
+	at knot//net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.pollTask(ServerChunkCache.java:626)
+	at knot//net.minecraft.server.level.ServerChunkCache.pollTask(ServerChunkCache.java:269)
+	at knot//net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:922)
+	at knot//net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:910)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:127)
+	at knot//net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:878)
+	at knot//net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:780)
+	at knot//net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:321)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: IO-Worker-3
+Stacktrace:
+	at knot//net.minecraft.world.level.chunk.storage.ChunkIOErrorReporter.createMisplacedChunkReport(ChunkIOErrorReporter.java:16)
+	at knot//net.minecraft.world.level.chunk.storage.ChunkIOErrorReporter.reportMisplacedChunk(ChunkIOErrorReporter.java:24)
+	at knot//net.minecraft.world.level.chunk.storage.SerializableChunkData.read(SerializableChunkData.java:230)
+	at knot//net.minecraft.server.level.ChunkMap.lambda$scheduleChunkLoad$3(ChunkMap.java:601)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:667)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:173)
+	at knot//net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.doRunTask(ServerChunkCache.java:617)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:147)
+	at knot//net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.pollTask(ServerChunkCache.java:626)
+	at knot//net.minecraft.server.level.ServerChunkCache.pollTask(ServerChunkCache.java:269)
+	at knot//net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:922)
+	at knot//net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:910)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:127)
+
+-- Misplaced Chunk --
+Details:
+	Stored Position: [3, 51]
+Stacktrace:
+	at knot//net.minecraft.world.level.chunk.storage.ChunkIOErrorReporter.createMisplacedChunkReport(ChunkIOErrorReporter.java:16)
+	at knot//net.minecraft.world.level.chunk.storage.ChunkIOErrorReporter.reportMisplacedChunk(ChunkIOErrorReporter.java:24)
+	at knot//net.minecraft.world.level.chunk.storage.SerializableChunkData.read(SerializableChunkData.java:230)
+	at knot//net.minecraft.server.level.ChunkMap.lambda$scheduleChunkLoad$3(ChunkMap.java:601)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:667)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:173)
+	at knot//net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.doRunTask(ServerChunkCache.java:617)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:147)
+	at knot//net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.pollTask(ServerChunkCache.java:626)
+	at knot//net.minecraft.server.level.ServerChunkCache.pollTask(ServerChunkCache.java:269)
+	at knot//net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:922)
+	at knot//net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:910)
+	at knot//net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:127)
+	at knot//net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:878)
+	at knot//net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:780)
+	at knot//net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:321)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+-- Chunk Info --
+Details:
+	Level: Arnis World 2
+	Dimension: minecraft:overworld
+	Storage: chunk
+	Position: [3, 19]
+Stacktrace:
+	at knot//net.minecraft.server.MinecraftServer.lambda$storeChunkIoError$0(MinecraftServer.java:2218)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+-- System Details --
+Details:
+	Minecraft Version: 26.1.2
+	Minecraft Version ID: 26.1.2
+	Operating System: Linux (amd64) version 7.0.0-1-cachyos
+	Java Version: 25.0.1, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 201286080 bytes (191 MiB) / 1367343104 bytes (1304 MiB) up to 4294967296 bytes (4096 MiB)
+	Memory (heap): init: 512MiB, used: 1109MiB, committed: 1304MiB, max: 4096MiB
+	Memory (non-head): init: 007MiB, used: 315MiB, committed: 322MiB, max: 000MiB
+	CPUs: 12
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 5 5500
+	Identifier: AuthenticAMD Family 25 Model 80 Stepping 0
+	Microarchitecture: Zen 3
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 6
+	Number of logical CPUs: 12
+	Graphics card #0 name: TU102 [GeForce RTX 2080 Ti Rev. A]
+	Graphics card #0 vendor: NVIDIA Corporation (0x10de)
+	Graphics card #0 VRAM (MiB): 288.00
+	Graphics card #0 deviceId: 0x1e07
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 96243.26
+	Virtual memory used (MiB): 21454.80
+	Swap memory total (MiB): 64162.00
+	Swap memory used (MiB): 0.04
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 31951.85, total: 32081.26
+	Space in storage for workdir (MiB): available: 290697.81, total: 472842.00
+	JVM Flags: 2 total; -Xms512m -Xmx4096m
+	Debug Flags: 0 total; 
+	Fabric Mods: 
+		ambientsounds: AmbientSounds 6.3.6
+		appleskin: AppleSkin 3.0.9+mc26.1
+		autoclicker: Auto Clicker 26.1.2.2
+		axiom: Axiom 5.4.1
+			com_moulberry_axiomclientapi-unobf: axiomclientapi-unobf 1.0.13
+			com_moulberry_mixinconstraints: mixinconstraints 1.0.9
+		betterstats: Better Statistics Screen 5.2.1+fabric-26.1
+		calcmod: CalcMod 1.5.0+fabric.26.1
+			clientarguments: clientarguments 1.12.0
+			org_mariuszgromada_math_mathparser_org-mxparser: MathParser.org-mXparser 5.0.6
+		chat_heads: Chat Heads 1.2.2
+		cicada: CICADA 0.15.1+26.1
+			org_yaml_snakeyaml: snakeyaml 2.2
+		clickthrough: ClickThrough Plus 3.6.4+26.1.1
+			folk_sisby_kaleido-config: kaleido-config 0.3.3+1.3.2
+		cloth-config: Cloth Config v26.1 26.1.154
+			cloth-basic-math: cloth-basic-math 0.6.1
+		collective: Collective 8.20
+		continuity: Continuity 3.0.1-beta.2+26.1
+		crash_assistant: Crash Assistant 1.11.8
+		creativecore: CreativeCore 2.14.14
+			net_neoforged_bus: bus 7.2.0
+		cullleaves: Cull Leaves 4.1.2
+		distanthorizons: Distant Horizons 3.0.2-b
+			fabric-api-base: Fabric API Base 2.0.3+ece0632339
+			fabric-api-lookup-api-v1: Fabric API Lookup API (v1) 2.0.10+d5a053b639
+			fabric-biome-api-v1: Fabric Biome API (v1) 18.0.4+35c80edc39
+			fabric-block-api-v1: Fabric Block API (v1) 3.0.2+ec56b60139
+			fabric-block-getter-api-v2: Fabric BlockGetter API (v2) 2.0.6+ec56b60139
+			fabric-client-gametest-api-v1: Fabric Client Game Test API (v1) 5.0.14+9c21967139
+			fabric-command-api-v2: Fabric Command API (v2) 3.0.5+e2bdee7839
+			fabric-content-registries-v0: Fabric Content Registries (v0) 11.0.12+d871b99e39
+			fabric-crash-report-info-v1: Fabric Crash Report Info (v1) 1.0.3+9f78a5a839
+			fabric-creative-tab-api-v1: Fabric Creative Tab API (v1) 5.0.10+d871b99e39
+			fabric-debug-api-v1: Fabric Debug API (v1) 1.0.1+c792624d39
+			fabric-dimensions-v1: Fabric Dimensions API (v1) 5.1.4+9cbf5da539
+			fabric-entity-events-v1: Fabric Entity Events (v1) 5.0.2+e2bdee7839
+			fabric-events-interaction-v0: Fabric Events Interaction (v0) 5.1.10+c82f046139
+			fabric-game-rule-api-v1: Fabric Game Rule API (v1) 4.0.5+d871b99e39
+			fabric-gametest-api-v1: Fabric Game Test API (v1) 4.0.13+00a1fba639
+			fabric-item-api-v1: Fabric Item API (v1) 14.1.0+9833182c39
+			fabric-key-mapping-api-v1: Fabric Key Mapping API (v1) 2.0.4+e2bdee7839
+			fabric-lifecycle-events-v1: Fabric Lifecycle Events (v1) 4.0.6+a9b9c17639
+			fabric-loot-api-v3: Fabric Loot API (v3) 3.0.11+00a1fba639
+			fabric-menu-api-v1: Fabric Menu API (v1) 2.0.12+d871b99e39
+			fabric-message-api-v1: Fabric Message API (v1) 7.0.5+dae8ce3e39
+			fabric-networking-api-v1: Fabric Networking API (v1) 6.3.0+50a808ce39
+			fabric-particles-v1: Fabric Particles (v1) 5.0.14+b61fef4339
+			fabric-recipe-api-v1: Fabric Recipe API (v1) 9.0.13+be4b75ae39
+			fabric-registry-sync-v0: Fabric Registry Sync (v0) 7.0.12+b61fef4339
+			fabric-rendering-fluids-v1: Fabric Rendering Fluids (v1) 6.0.1+d871b99e39
+			fabric-resource-conditions-api-v1: Fabric Resource Conditions API (v1) 6.0.5+00a1fba639
+			fabric-resource-loader-v0: Fabric Resource Loader (v0) 3.3.16+4fc5413f39
+			fabric-resource-loader-v1: Fabric Resource Loader (v1) 2.0.9+d871b99e39
+			fabric-screen-api-v1: Fabric Screen API (v1) 5.0.1+d871b99e39
+			fabric-serialization-api-v1: Fabric Serialization API (v1) 2.0.3+11a26f3139
+			fabric-sound-api-v1: Fabric Sound API (v1) 2.0.4+11a26f3139
+			fabric-tag-api-v1: Fabric Tag API (v1) 2.0.9+11a26f3139
+			fabric-transitive-access-wideners-v1: Fabric Transitive Access Wideners (v1) 8.0.11+d871b99e39
+		dynamic_fps: Dynamic FPS 3.11.6
+			dynamic_fps_common: Dynamic FPS Common 3.11.6
+			net_lostluma_battery: battery 2.0.0
+		emojis: Emojis 1.0.3
+		entity-view-distance: Entity View Distance 1.8.0+26.1
+		entity_model_features: Entity Model Features 3.1.1
+		entity_texture_features: Entity Texture Features 7.1
+		entityculling: EntityCulling 1.10.1
+			transition: TRansition 1.0.17
+			trender: TRender 1.0.12
+		fabric-api: Fabric API 0.146.1+26.1.2
+			fabric-convention-tags-v2: Fabric Convention Tags (v2) 4.4.0+f006eade4c
+			fabric-data-attachment-api-v1: Fabric Data Attachment API (v1) 2.2.4+d602a8964c
+			fabric-data-generation-api-v1: Fabric Data Generation API (v1) 24.0.18+35c80edc4c
+			fabric-model-loading-api-v1: Fabric Model Loading API (v1) 8.0.4+c80601bb4c
+			fabric-object-builder-api-v1: Fabric Object Builder API (v1) 23.0.14+b95dd56e4c
+			fabric-renderer-api-v1: Fabric Renderer API (v1) 13.0.1+c80601bb4c
+			fabric-renderer-indigo: Fabric Renderer - Indigo 8.0.3+a6be36ef4c
+			fabric-rendering-v1: Fabric Rendering (v1) 23.0.5+08c26e364c
+			fabric-transfer-api-v1: Fabric Transfer API (v1) 8.0.4+357ea7334c
+		fabric-language-kotlin: Fabric Language Kotlin 1.13.11+kotlin.2.3.21
+			org_jetbrains_kotlin_kotlin-reflect: kotlin-reflect 2.3.21
+			org_jetbrains_kotlin_kotlin-stdlib: kotlin-stdlib 2.3.21
+			org_jetbrains_kotlin_kotlin-stdlib-jdk7: kotlin-stdlib-jdk7 2.3.21
+			org_jetbrains_kotlin_kotlin-stdlib-jdk8: kotlin-stdlib-jdk8 2.3.21
+			org_jetbrains_kotlinx_atomicfu-jvm: atomicfu-jvm 0.32.1
+			org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm: kotlinx-coroutines-core-jvm 1.10.2
+			org_jetbrains_kotlinx_kotlinx-coroutines-jdk8: kotlinx-coroutines-jdk8 1.10.2
+			org_jetbrains_kotlinx_kotlinx-datetime-jvm: kotlinx-datetime-jvm 0.7.1
+			org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm: kotlinx-io-bytestring-jvm 0.9.0
+			org_jetbrains_kotlinx_kotlinx-io-core-jvm: kotlinx-io-core-jvm 0.9.0
+			org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm: kotlinx-serialization-cbor-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-serialization-core-jvm: kotlinx-serialization-core-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-serialization-json-jvm: kotlinx-serialization-json-jvm 1.11.0
+		fabricloader: Fabric Loader 0.19.2
+			mixinextras: MixinExtras 0.5.4
+		fabrishot: Fabrishot 1.17.0
+		fadeless: Fadeless 2.0.8-26.1
+		fallingleaves: Falling Leaves 2.0.5
+		ferritecore: FerriteCore 9.0.0
+		flashback: Flashback 0.39.4
+			lattice: Lattice 2.0.1+26.1
+			mixinsquared: MixinSquared 0.3.7-beta.1
+			org_apache_commons_commons-math3: commons-math3 3.6.1
+			org_apache_httpcomponents_httpclient: httpclient 4.5.14
+			org_apache_httpcomponents_httpcore: httpcore 4.4.16
+		fpsdisplay: FPS-Display 5.0.1+26.1.1
+		freecam: Freecam 1.4.0-alpha.3
+			freecam_cloth-config_26_1: 26.1 cloth-config-1.4.0-alpha.3+mc26.1.2
+		fullbrightnesstoggle: Full Brightness Toggle 4.5
+		held-item-info: Held Item Info 1.9.1
+		immediatelyfast: ImmediatelyFast 1.15.2+26.1.2
+			net_lenni0451_reflect: Reflect 1.6.2
+		iris: Iris 1.10.9+mc26.1.1
+			io_github_douira_glsl-transformer: glsl-transformer 3.0.0-pre3
+			org_anarres_jcpp: jcpp 1.4.14
+			org_antlr_antlr4-runtime: antlr4-runtime 4.13.1
+		jade: Jade 26.0.8+fabric
+		java: OpenJDK 64-Bit Server VM 25
+		languagereload: Language Reload 1.7.6+26.1
+		lazy-language-loader: lazy-language-loader 0.5.0
+		libjf: LibJF 26.1.2
+			libjf-base: LibJF Base 26.1.2
+			libjf-config-commands: LibJF Config Commands 26.1.2
+			libjf-config-core-v2: LibJF Config 26.1.2
+			libjf-config-network-v0: LibJF Config: Network 26.1.2
+			libjf-config-ui-tiny: LibJF Config UI: Tiny 26.1.2
+			libjf-data-manipulation-v0: LibJF Data Manipulation 26.1.2
+			libjf-data-v0: LibJF Data 26.1.2
+			libjf-mainhttp-v0: LibJF MainHTTP 26.1.2
+			libjf-resource-pack-entry-widgets-v0: LibJF Resource Pack Entry Widgets 26.1.2
+			libjf-translate-v1: LibJF Translate 26.1.2
+			libjf-unsafe-v0: LibJF Unsafe 26.1.2
+			libjf-web-v1: LibJF Web 26.1.2
+		litematica: Litematica 0.27.1
+			conditional-mixin: conditional mixin 0.6.4
+		lithium: Lithium 0.24.2+mc26.1.2
+		malilib: MaLiLib 0.28.2
+		midnightlib: MidnightLib 1.9.2
+		minecraft: Minecraft 26.1.2
+		minihud: MiniHUD 0.39.1
+		modmenu: Mod Menu 18.0.0-alpha.8
+			placeholder-api: Placeholder API 3.0.0-beta.2+26.1
+		morechathistory: More Chat History 2.0.0
+		nochatreports: No Chat Reports 26.1-v2.19.0
+		notenoughanimations: NotEnoughAnimations 1.12.2
+		pingview: Ping View 1.5.2
+		presencefootsteps: Presence Footsteps 1.13.0+26.1
+			kirin: Kirin UI 1.22.0-beta.1+26.1
+		puzzle: Puzzle 2.3.1
+		reeses-sodium-options: Reese's Sodium Options 2.0.5+mc26.1.1
+		shulkerboxtooltip: Shulker Box Tooltip 5.2.18+26.1
+		sodium: Sodium 0.8.10+mc26.1.2
+		sodium-extra: Sodium Extra 0.8.7+mc26.1.1
+		sound_physics_remastered: Sound Physics Remastered 1.5.1+26.1.2
+		tcdcommons: TCDCommons API 5.2.1+fabric-26.1
+		visuality: Visuality 0.7.13+26.1
+		voicechat: Simple Voice Chat 2.6.16+26.1.2
+			voicechat_api: Simple Voice Chat API 2.6.13
+		xaerominimap: Xaero's Minimap 25.3.11
+			xaerolib: XaeroLib 1.1.13
+		xaeroworldmap: Xaero's World Map 1.40.14
+		yet_another_config_lib_v3: YetAnotherConfigLib 3.9.2+26.1-fabric
+			com_twelvemonkeys_common_common-image: common-image 3.12.0
+			com_twelvemonkeys_common_common-io: common-io 3.12.0
+			com_twelvemonkeys_common_common-lang: common-lang 3.12.0
+			com_twelvemonkeys_imageio_imageio-core: imageio-core 3.12.0
+			com_twelvemonkeys_imageio_imageio-metadata: imageio-metadata 3.12.0
+			com_twelvemonkeys_imageio_imageio-webp: imageio-webp 3.12.0
+			org_quiltmc_parsers_gson: gson 0.2.1
+			org_quiltmc_parsers_json: json 0.2.1
+		zfastnoise: Fast Noise 1.0.29-ocl+26.1.2
+			com_electronwill_night-config_core: core 3.8.3
+			com_electronwill_night-config_toml: toml 3.8.3
+		zoomify: Zoomify 2.16.0+26.1
+	Loaded Shaderpack: (off)

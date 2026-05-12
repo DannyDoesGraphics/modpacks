@@ -1,0 +1,8 @@
+name = "fpsdisplay-5.0.1+26.1.1"
+filename = "fpsdisplay-5.0.1+26.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DIlqwRFH/versions/BBCANlij/fpsdisplay-5.0.1%2B26.1.1.jar"
+hash-format = "sha512"
+hash = "b9b88cd8b49c8ce615ebf8f8983828fdbf8525c5c71ccdb25581eab09da2668a5a78a1c91d4fc4a81098ec5de5f6ac7e01a07a12d7dfdaf487c2a14869d790e5"

@@ -1,0 +1,8 @@
+name = "Fantasy_Shaders_v1.0"
+filename = "Fantasy_Shaders_v1.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/l6di6hYz/versions/WStjKbhO/Fantasy_Shaders_v1.0.zip"
+hash-format = "sha512"
+hash = "22bf52d41c9620c114103e9f2f0b441d40cc74788b15c1bc511e8dc0082244cfdfe753eabfae4ab3033c5a2e38082be0a32b21eda50bc3723f1f75e292b707e3"

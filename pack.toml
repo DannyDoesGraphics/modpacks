@@ -1,0 +1,12 @@
+name = "Sodium Plus"
+version = "2.3.7"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c85d06059b4a4865b986945561c1fad339bfab5f78ea7364a71e7def50a15351"
+
+[versions]
+fabric = "0.19.2"
+minecraft = "26.1.2"

@@ -1,0 +1,18 @@
+{
+    "isEnabled": true,
+    "x": 0,
+    "y": 0,
+    "textColor": -1,
+    "valueTextColor": -16261400,
+    "scale": 1.0,
+    "backgroundColor": -1,
+    "backgroundOpacity": 0.5,
+    "backgroundEnabled": true,
+    "satisfyTpsCount": true,
+    "textShadow": true,
+    "useServerProvidedData": true,
+    "askedForServerProvidedData": false,
+    "showCompatibilityToast": true,
+    "customText": "",
+    "displayModeTps": true
+}

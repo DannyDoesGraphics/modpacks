@@ -1,0 +1,71 @@
+{
+  "bookmarkedItems": [
+    {
+      "id": "minecraft:stone",
+      "count": 1
+    },
+    {
+      "id": "minecraft:twisting_vines",
+      "count": 1
+    },
+    {
+      "id": "minecraft:bamboo_raft",
+      "count": 1
+    },
+    {
+      "id": "minecraft:lodestone",
+      "count": 2
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_chain",
+      "count": 1
+    },
+    {
+      "id": "minecraft:bamboo_planks",
+      "count": 64
+    },
+    {
+      "id": "minecraft:deepslate_tiles",
+      "count": 17
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 1
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 1
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "count": 64
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "count": 1
+    },
+    {
+      "id": "minecraft:iron_boots",
+      "count": 1,
+      "components": {
+        "minecraft:damage": 9
+      }
+    },
+    {
+      "id": "minecraft:resin_brick_wall",
+      "count": 1
+    },
+    {
+      "id": "minecraft:copper_bars",
+      "count": 1
+    },
+    {
+      "id": "minecraft:stick",
+      "count": 4
+    },
+    {
+      "id": "minecraft:cocoa_beans",
+      "count": 4
+    }
+  ]
+}
