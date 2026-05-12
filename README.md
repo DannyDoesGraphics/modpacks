@@ -1,2 +1,2 @@
 # modpacks
-Auto-generated post-processed modpacks.
+This repository only contains branches for modpacks.
