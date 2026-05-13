@@ -1,0 +1,14 @@
+name = "BBL Routers"
+filename = "routers-1.21.1-1.1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/g69ApBz2/versions/ukuqA39b/routers-1.21.1-1.1.7.jar"
+hash-format = "sha512"
+hash = "a54bf0b7357d9cb4f2d4c6ca376fef859fcde6c0e167f2d2bf25dc19163eb18f98a6bac9cac7374c785a0ea4867b1e51a57c7d058a9ac836bdc6fb8e716b2aa2"
+
+[update]
+
+[update.modrinth]
+mod-id = "g69ApBz2"
+version = "ukuqA39b"

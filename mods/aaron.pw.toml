@@ -1,0 +1,14 @@
+name = "Aaron"
+filename = "aaron-1.21.1-1.11.0-build.269.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/usfxOp9L/versions/rgOeoaVe/aaron-1.21.1-1.11.0-build.269.jar"
+hash-format = "sha512"
+hash = "5ab939d53bc829a33ab37bf0f7b0b7be9276de1acc95c9efeba99980fac3388c3ecd1d139cadc3ac7960b8166420627e7b745ce470b188304d3bda318d0f1adb"
+
+[update]
+
+[update.modrinth]
+mod-id = "usfxOp9L"
+version = "rgOeoaVe"

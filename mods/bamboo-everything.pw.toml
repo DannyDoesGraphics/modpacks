@@ -1,0 +1,14 @@
+name = "Bamboo Everything"
+filename = "bambooeverything-neoforge-21.1.2+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cpRkny9R/versions/l401evM2/bambooeverything-neoforge-21.1.2%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "2ad9cf471d6a5b774ea65e1341058ac6c913e4c4d6f66d7bc736af7d7831c088a810bac473cf75fe752057eb40ebfd49b7ab120ad0888c45fe850fed267af01e"
+
+[update]
+
+[update.modrinth]
+mod-id = "cpRkny9R"
+version = "l401evM2"

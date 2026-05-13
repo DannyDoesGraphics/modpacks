@@ -1,0 +1,14 @@
+name = "Carbon Config"
+filename = "CarbonConfig-Neoforge-1.21-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1jDdpgcc/versions/mIrUmlpI/CarbonConfig-Neoforge-1.21-2.0.2.jar"
+hash-format = "sha512"
+hash = "55432f191e341a1f245f7c8d518eb198853499b5a2ed25f762717b8e1b490a940c3f58bb9637e03e1c150e3441eb9d3d14ecc790946b38cfa035267544cca083"
+
+[update]
+
+[update.modrinth]
+mod-id = "1jDdpgcc"
+version = "mIrUmlpI"

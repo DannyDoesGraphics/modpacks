@@ -1,0 +1,14 @@
+name = "Refined Storage"
+filename = "refinedstorage-neoforge-2.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4088004e38e1b18eb0742e506c0cfdc2f3831b41"
+mode = "metadata:curseforge"
+
+[update]
+
+[update.curseforge]
+project-id = 243076
+file-id = 8016647

@@ -1,0 +1,14 @@
+name = "Schematic Energistics"
+filename = "schematicenergistics-1.21.1-1.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2qXuuYu8/versions/oQLs6ojr/schematicenergistics-1.21.1-1.5.2.jar"
+hash-format = "sha512"
+hash = "09e9524f6823a6485e0c4f9eab48dad0e0d28658e6eac1f0873d6a7eee89cc753c849bf4152e613cab5050472e0d4250ffc1365c0d0e375fa362a4603fa79978"
+
+[update]
+
+[update.modrinth]
+mod-id = "2qXuuYu8"
+version = "oQLs6ojr"

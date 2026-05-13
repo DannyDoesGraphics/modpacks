@@ -1,0 +1,14 @@
+name = "Custom Machinery Mekanism"
+filename = "CustomMachineryMekanism-1.21.1-1.4.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VFxg3xmP/versions/goYuRBwZ/CustomMachineryMekanism-1.21.1-1.4.15.jar"
+hash-format = "sha512"
+hash = "85ba361835a7e11b71740c84141825cce4256863bef22778572f823501d733d3df3beab04bd73278d420d96dca4c82bb362a449c8165775c1e3008dcfb249b49"
+
+[update]
+
+[update.modrinth]
+mod-id = "VFxg3xmP"
+version = "goYuRBwZ"

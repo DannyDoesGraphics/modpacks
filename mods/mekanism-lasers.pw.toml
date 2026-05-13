@@ -1,0 +1,14 @@
+name = "Mekanism Lasers"
+filename = "mekanism_lasers-1.1.10.3-a.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hvFdcxrV/versions/r5nDcriB/mekanism_lasers-1.1.10.3-a.jar"
+hash-format = "sha512"
+hash = "5791a370c6394919aa766f92d478838f8390a22c9c6a1b0096d2c08964a9a027d6be76e326464acd2d4125b6131e65c91a41a623f6f2ea0880af0ca6405fe212"
+
+[update]
+
+[update.modrinth]
+mod-id = "hvFdcxrV"
+version = "r5nDcriB"

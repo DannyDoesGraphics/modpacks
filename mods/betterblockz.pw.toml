@@ -1,0 +1,14 @@
+name = "BetterBlockZ"
+filename = "betterblockz-0.2.8-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oPU4euBQ/versions/FWeOsEya/betterblockz-0.2.8-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "f6cc1f7693bcbdacb621b8a8d0d132f961a3282bcf9ece9486e4b16c332e66791882f7fba45b2272a520afb8565ee134a8d9d519f1024c822d2ceb9dc52a5e3b"
+
+[update]
+
+[update.modrinth]
+mod-id = "oPU4euBQ"
+version = "FWeOsEya"

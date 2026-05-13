@@ -1,0 +1,14 @@
+name = "Oritech - Nice Pipes"
+filename = "Oritech - Nice Pipes.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uwuvEqAV/versions/3DUehxbj/Oritech%20-%20Nice%20Pipes.zip"
+hash-format = "sha512"
+hash = "fc3fbaf92bfa77c5b4400099e00e19a860695f1f57215becd699973d03531a8ba6e77f876dfb655dc405d5a0190eda69e07e3955ee0cc90e64dd6fd7c5304a8e"
+
+[update]
+
+[update.modrinth]
+mod-id = "uwuvEqAV"
+version = "3DUehxbj"

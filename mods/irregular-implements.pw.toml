@@ -1,0 +1,14 @@
+name = "Irregular Implements"
+filename = "irregular-implements-1.21.1-1.10.3-build.237.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ni6E23lq/versions/G9b3eIdx/irregular-implements-1.21.1-1.10.3-build.237.jar"
+hash-format = "sha512"
+hash = "65087ad1113c08ea7f95302bf1739dbde12607a5e3f2e4b126a77bae034d96628fee90d054b4906cc78dbc0ec1233f1d54e640c4f8f1e94ec1179384dc9d321a"
+
+[update]
+
+[update.modrinth]
+mod-id = "Ni6E23lq"
+version = "G9b3eIdx"

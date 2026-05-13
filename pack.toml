@@ -1,0 +1,13 @@
+name = "FTB StoneBlock 4"
+author = "FTB Team"
+version = "1.12.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3821cf120401da65eba89903553ae9301a52948e61fc681b837bdea647ae1f80"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.224"

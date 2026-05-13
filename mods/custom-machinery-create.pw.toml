@@ -1,0 +1,14 @@
+name = "Custom Machinery Create"
+filename = "CustomMachineryCreate-1.21.1-1.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NHh2cWu8/versions/ctRWtVmI/CustomMachineryCreate-1.21.1-1.2.4.jar"
+hash-format = "sha512"
+hash = "a5e119ce744f2ba5d16fde6ceef9e746ed05d8501b307d9f6425b3a8676ff6c6f207fd17a66e1a6de0374a1a4ab2d846a76f3a1fe3657b88f1b74065f4d3c1e7"
+
+[update]
+
+[update.modrinth]
+mod-id = "NHh2cWu8"
+version = "ctRWtVmI"

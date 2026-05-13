@@ -1,0 +1,14 @@
+name = "Refined Construction Sticks"
+filename = "refinedsticks-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/G4DDLIRm/versions/v15fXHrq/refinedsticks-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "868f3ed831ced96f6282f079cde19cc0b930e8fff6709c995a2cb32e30c1fbf34f7dec2ae0a3584e6a3137fee32a9c0ed61ed073bbad3fefd11166d79d0ada5f"
+
+[update]
+
+[update.modrinth]
+mod-id = "G4DDLIRm"
+version = "v15fXHrq"

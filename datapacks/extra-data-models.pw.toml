@@ -1,0 +1,14 @@
+name = "Hostile Neural Networks: Extra Data Models"
+filename = "ExtraDataModels-1.21-4.3.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MY5mpO0W/versions/tmKDM66N/ExtraDataModels-1.21-4.3.zip"
+hash-format = "sha512"
+hash = "093ae955048edc6a8da50222b0dd2cf6871215ef3c6599968bddc8a11758c58b3a5157b33a4e38f270c4bdaa1eec11f5f776bc1f7fd0ac52cf8f0c7d3f4ca123"
+
+[update]
+
+[update.modrinth]
+mod-id = "MY5mpO0W"
+version = "tmKDM66N"

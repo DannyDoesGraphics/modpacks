@@ -1,0 +1,14 @@
+name = "Oritech Things"
+filename = "oritechthings-0.0.42.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C7tBAibK/versions/h9n9mleU/oritechthings-0.0.42.jar"
+hash-format = "sha512"
+hash = "1867dbdd44a44d7861a3b013d9bfdd15e5b32fe3bdbd55459528b2a1b432374e6b06267e14cdf3aec7159eab0281655bf24f7d1575129de16255e468a1e18073"
+
+[update]
+
+[update.modrinth]
+mod-id = "C7tBAibK"
+version = "h9n9mleU"

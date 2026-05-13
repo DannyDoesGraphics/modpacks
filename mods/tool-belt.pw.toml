@@ -1,0 +1,14 @@
+name = "Tool Belt"
+filename = "ToolBelt-1.21.1-2.2.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6ddd0defb32f841dc3303fd6131d8af4103e136f"
+mode = "metadata:curseforge"
+
+[update]
+
+[update.curseforge]
+project-id = 260262
+file-id = 8001966
